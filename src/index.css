@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* simple global styles */
+html,body,#root { height: 100%; }
+body { @apply bg-slate-50 text-slate-800 font-sans; }
+.container { @apply max-w-6xl mx-auto px-4; }
